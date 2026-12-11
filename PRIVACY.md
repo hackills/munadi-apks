@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective: 8 November 2026**
+**Effective: 11 December 2026**
 
 Munadi is a simple, offline prayer-times app that began in Qatar.
 This policy explains what the app does with data. It covers the GitHub APK build.
@@ -41,10 +41,10 @@ In Qatar, prayer times follow the Qatar Calendar House timetable, stored inside
 the app, using the Doha table by default. You can choose Abu Samra, Dukhan or
 Al Shamal in Settings, and the app may suggest one when location is available.
 
-In other regions (currently Saudi Arabia, the United Arab Emirates, Kuwait, Oman, and Pakistan), prayer times are calculated on your
+In other regions (listed at https://munadi-prayer.vercel.app/regions/), prayer times are calculated on your
 device from the coordinates of the city you choose in Settings, using an
 open-source calculation library. Nothing about the calculation leaves your
-device.
+device. Singapore uses its official timetable, also stored inside the app.
 
 You can export your settings to a file you choose and import it later. The file
 is saved where you put it; Munadi does not upload it.

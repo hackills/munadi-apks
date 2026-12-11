@@ -1,10 +1,10 @@
 # Munadi APK
 
-Simple and lightweight, beautifully designed, and privacy-focused by default: accurate offline prayer times, iqamah, qibla, adhan and widget—all in one, in Arabic and English, with no ads and no trackers.
+Simple and lightweight, beautifully designed, and privacy-focused by default: accurate offline prayer times, iqamah, qibla, adhan and widget—all in one, in Arabic, English and Urdu, with no ads and no trackers.
 
-Munadi began in Qatar, where it follows the Qatar Calendar House timetable. It also
-covers Saudi Arabia, the United Arab Emirates, Kuwait, Oman and Pakistan, where prayer
-times are calculated on your phone for the city you choose.
+Munadi began in Qatar, where it follows the Qatar Calendar House timetable. In
+[other supported countries](https://munadi-prayer.vercel.app/regions/), prayer times are
+calculated on your phone for the city you choose; Singapore uses its official timetable.
 
 This repository hosts signed APK releases for **Munadi**. The source repository is private.
 
