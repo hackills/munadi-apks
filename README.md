@@ -4,7 +4,7 @@ Simple and lightweight, beautifully designed, and privacy-focused by default: ac
 
 Munadi began in Qatar, where it follows the Qatar Calendar House timetable. In
 [other supported countries](https://munadi-prayer.vercel.app/regions/), prayer times are
-calculated on your phone for the city you choose; Singapore uses its official timetable.
+calculated on your phone for the city you choose.
 
 This repository hosts signed APK releases for **Munadi**. The source repository is private.
 

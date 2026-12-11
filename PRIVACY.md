@@ -44,7 +44,7 @@ Al Shamal in Settings, and the app may suggest one when location is available.
 In other regions (listed at https://munadi-prayer.vercel.app/regions/), prayer times are calculated on your
 device from the coordinates of the city you choose in Settings, using an
 open-source calculation library. Nothing about the calculation leaves your
-device. Singapore uses its official timetable, also stored inside the app.
+device.
 
 You can export your settings to a file you choose and import it later. The file
 is saved where you put it; Munadi does not upload it.
